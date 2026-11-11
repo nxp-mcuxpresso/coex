@@ -27,9 +27,18 @@ To learn more about building and running the examples please check:
 
 - EVKCMIMXRT1060 -> [README-EVKCMIMXRT1060](build/evkcmimxrt1060/readme.md)
 
+- EVKBMIMXRT1170 -> [README-EVKBMIMXRT1170](build/evkbmimxrt1170/readme.md)
+
+- FRDM-IMXRT1152 -> [README-FRDM-IMXRT1152](build/frdmimxrt1152/readme.md)
+
 **SDK Package (MCUXpresso IDE build):**
 
 - RDRW612 / FRDMRW612 -> [README-MCUXpresso](third_party/mcuxpresso_support/README.md)
+
+**Note:**
+1. Download [MCUXpresso IDE](https://www.nxp.com/products/wireless-connectivity/sub-ghz-ism-bands/mcuxpresso-integrated-development-environment-ide:MCUXpresso-IDE)
+
+2. **(IMPORTANT)** Download [LinkServer](https://www.nxp.com/design/design-center/software/development-software/mcuxpresso-software-and-tools-/linkserver-for-microcontrollers:LINKSERVER). Install **LATEST** LinkServer and the installer offers the possibility to detect and automatically assocaite with existing MCXUpresso IDE products(versions 24.09 or newer). Refer to [GUIDE](https://www.nxp.com/docs/en/user-guide/UG10219.pdf).
 
 ## Contribution
 Contributions are not currently accepted. Guidelines to contribute will be posted in the future.
