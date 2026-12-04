@@ -1,20 +1,18 @@
         *(EXCLUDE_FILE(
-            *fsl_adapter_flexspi_nor_flash.o
-            *NV_Flash.o
-            *fsl_flexspi.o
-            *mflash_drv.o
             *queue.o
             *tcp_out.o
             *mlan_sdio.o
             *mlan_11n.o
             *mlan_11n_aggr.o
             *mlan_11n_rxreorder.o
+            *lib_a-memcpy-stub.o
             *tcp_in.o
             *inet_chksum.o
             *timers.o
             *fsl_usdhc.o
             *port.o
             *wifi-sdio.o
+            *startup_mimxrt1062.o
             *fsl_sdio.o
             *pbuf.o
             *tcp.o
